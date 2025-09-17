@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+xgboost
+openai
+streamlit
+matplotlib
+seaborn
+plotly
+langchain
+chromadb
